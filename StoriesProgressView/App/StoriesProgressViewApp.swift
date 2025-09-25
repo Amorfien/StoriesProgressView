@@ -11,7 +11,7 @@ import SwiftUI
 struct StoriesProgressViewApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            StoriesView()
         }
     }
 }

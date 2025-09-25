@@ -1,6 +1,7 @@
 {
-  "colors" : [
+  "images" : [
     {
+      "filename" : "bank4.png",
       "idiom" : "universal"
     }
   ],
